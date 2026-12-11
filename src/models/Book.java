@@ -10,9 +10,10 @@ public class Book extends LibraryItem {
     private String author;
     private String isbn;
     private BookStatus status;
+    private int year;
 
     public Book(String id, String title,
-                String author, String isbn) {
+                String author, String isbn, int year) {
 
         super(id, title);
 
@@ -24,8 +25,13 @@ public class Book extends LibraryItem {
             throw new IllegalArgumentException("ISBN cannot be empty");
         }
 
+        if (year <= 0) {
+            throw new IllegalArgumentException("Year must be positive");
+        }
+
         this.author = author;
         this.isbn = isbn;
+        this.year = year;
         this.status = BookStatus.AVAILABLE;
     }
 
@@ -39,6 +45,10 @@ public class Book extends LibraryItem {
 
     public BookStatus getStatus() {
         return status;
+    }
+
+    public int getYear() {
+        return year;
     }
 
     public void setStatus(BookStatus status) {

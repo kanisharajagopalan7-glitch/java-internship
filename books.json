@@ -1,0 +1,36 @@
+[ {
+  "id" : "1",
+  "title" : "The Alchemist",
+  "author" : "Paulo Coelho",
+  "isbn" : "9780061122415",
+  "status" : "AVAILABLE",
+  "year" : 1988
+}, {
+  "id" : "2",
+  "title" : "Wings of Fire",
+  "author" : "APJ Abdul Kalam",
+  "isbn" : "9788173711466",
+  "status" : "AVAILABLE",
+  "year" : 1999
+}, {
+  "id" : "3",
+  "title" : "Atomic Habits",
+  "author" : "James Clear",
+  "isbn" : "9780735211292",
+  "status" : "AVAILABLE",
+  "year" : 2018
+}, {
+  "id" : "4",
+  "title" : "The Hobbit",
+  "author" : "JR Tolkien",
+  "isbn" : "9780547928227",
+  "status" : "AVAILABLE",
+  "year" : 1937
+}, {
+  "id" : "5",
+  "title" : "Rich Dad Poor Dad",
+  "author" : "Robert Kiyosaki",
+  "isbn" : "9781612680194",
+  "status" : "AVAILABLE",
+  "year" : 1997
+} ]
